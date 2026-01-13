@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All About JavaScript</title>
+    <link rel="stylesheet" href="external.css">
+</head>
+<body>
+<h1 class="light-text-shadow white-text-shadow">All About JavaScript</h1>
+ <script>window.alert('Hello!');</script>
+     <div class="top-bar">
+      <div class="top-bar__content">
+        <section class="Creator">
+          <span>JavaScript was created by Brendan Eich in 1995</span>
+        </section>
+      </div>
+    <div id="paragraph" class="light-text-shadow white-text-shadow" style="color: rgb(255, 251, 255)"></div>
+    <div id="paragraph2" class="light-text-shadow white-text-shadow"></div>
+    <div id="paragraph3" class="light-text-shadow white-text-shadow"></div>
+    <div id="paragraph4" class="light-text-shadow white-text-shadow"></div>
+
+    <p class="pop-box light-text-shadow white-text-shadow">Did you know JavaScript was created in just 10 days? It also wasn't called "JavaScript" at first, it had other names like LiveScript and Mocha!</p>
+
+    <script>
+        // JavaScript
+        let paragraph = 'JavaScript is a programming language commonly ';
+        let paragraph2 = 'used in web development to create interactive enhancements.';
+        let paragraph3 = 'It is essential alongside HTML and CSS, as it helps with ';
+        let paragraph4 = 'implementing functionality across any applications, as well as development of webs, apps and games.';
+        document.getElementById('paragraph2').innerHTML = paragraph + paragraph2;
+        document.getElementById('paragraph3').innerHTML = paragraph3 + paragraph4;
+    </script>
+</body>
+</html>
